@@ -1,265 +1,219 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Akses KAS77 di HP Android &amp; iOS: Panduan Browser Aman</title>
-  <meta name="description" content="Simak cara mengakses KAS77 lewat browser HP Android dan iPhone tanpa aplikasi tambahan, cara simpan pintasan layar utama, dan tips cek keamanan HTTPS.">
-  <link rel="canonical" href="https://kas77id.github.io/">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Akses KAS77 di HP Android &amp; iOS: Panduan Browser Aman">
-  <meta property="og:description" content="Simak cara mengakses KAS77 lewat browser HP Android dan iPhone tanpa aplikasi tambahan, cara simpan pintasan layar utama, dan tips cek keamanan HTTPS.">
-  <meta property="og:url" content="https://kas77id.github.io/">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cara Cek Keamanan APK KAS77 di Android Tanpa Instalasi</title>
+  <meta name="description" content="Menerima file KAS77.apk lewat pesan? Tunda pemasangan. Ikuti panduan cek keaslian sumber, pindai virus lewat HP, dan langkah darurat jika telanjur terinstal.">
+  <meta name="author" content="Tim Redaksi">
   <meta property="og:locale" content="id_ID">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "Apakah perlu mengunduh file APK atau aplikasi khusus untuk membuka KAS77 di HP?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Tidak perlu. Seluruh halaman dirancang responsif agar bisa dibuka langsung lewat browser bawaan seperti Google Chrome di Android maupun Safari di iPhone."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Apakah pintasan layar utama (Add to Home Screen) aman dan memakan memori HP?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Aman dan sangat ringan karena pintasan tersebut hanya berupa tautan cepat menuju browser, bukan instalasi aplikasi penuh sehingga hampir tidak memakai ruang penyimpanan."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Kenapa tampilan halaman di HP kadang terasa lambat saat memakai data seluler?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Penyebab tersering adalah sinyal seluler yang tidak stabil, terlalu banyak tab browser terbuka bersamaan, atau cache lama yang menumpuk. Memuat ulang halaman setelah membersihkan cache biasanya membantu."
-        }
-      }
-    ]
-  }
-  </script>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Cara Cek Keamanan APK KAS77 di Android Tanpa Instalasi">
+  <meta property="og:description" content="Menerima file KAS77.apk lewat pesan? Tunda pemasangan. Ikuti panduan cek keaslian sumber, pindai virus lewat HP, dan langkah darurat jika telanjur terinstal.">
+  <meta property="article:modified_time" content="2026-12-28">
   <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0f766e;
-      --accent-soft: #f0fdfa;
+:root{color-scheme:light;--paper:#fffefa;--ink:#102d40;--body:#243f4b;--accent:#076956;--line:#cbdcd5;--soft:#edf6f1;--gold:#eca435}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:1.125rem/1.68 "Source Sans 3","Segoe UI",Arial,sans-serif;color:var(--body);-webkit-font-smoothing:antialiased}
+article{max-width:49rem;width:calc(100% - 3.2rem);margin:0 auto;padding:clamp(1.6rem,5vw,4rem) 0 4rem;overflow-wrap:break-word}
+h1,h2,h3{color:var(--ink);text-wrap:balance;line-height:1.18;scroll-margin-top:1.25rem}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.15rem,5.3vw,3.6rem);line-height:1.06;letter-spacing:-.036em;margin:.5em 0 .46em;font-weight:700}
+h2{font-size:clamp(1.55rem,3.5vw,2rem);margin:1.55em 0 .65em;letter-spacing:-.029em;padding-top:1.1em;border-top:1px solid var(--line)}
+h3{font-size:1.24em;line-height:1.29;letter-spacing:-.014em;margin:1.45em 0 .45em}
+p{margin:0 0 1em;text-wrap:pretty}
+strong{font-weight:700;color:var(--ink)}
+a{color:var(--accent);text-decoration-color:#56a898;text-underline-offset:.16em;text-decoration-thickness:1.3px}
+a:hover{text-decoration-color:currentColor} a:focus-visible,.banding:focus-visible{outline:3px solid #ac6612;outline-offset:4px}
+code{font-size:.91em;background:var(--soft);color:var(--ink);padding:.08em .3em;border-radius:4px}
+.folio{display:flex;justify-content:space-between;align-items:center;gap:.55rem 1rem;flex-wrap:wrap;padding:0 0 .95rem;border-bottom:2px solid var(--ink);font-size:.88rem;color:#445f65;font-weight:500}
+.folio b{display:flex;align-items:center;gap:.65rem;color:var(--accent);font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}
+.folio b:before{content:"";display:block;width:.94rem;height:.94rem;background:var(--gold);clip-path:polygon(50% 0%,100% 17%,95% 61%,78% 83%,50% 100%,22% 83%,5% 61%,0 17%)}
+.lead{font-size:1.11em;line-height:1.58;color:var(--ink)}
+.lead strong:first-child{color:var(--accent)}
+figure{margin:1.7rem 0 2rem}
+figure img{display:block;width:100%;height:auto;border-radius:10px}
+figure + h2 {margin-top:1.14em;padding-top:0;border:0}
+.banding{margin:1.2em auto 1.4em;border-radius:.5rem;border:1px solid var(--line);font-size:.92em;line-height:1.45;background:#fff}
+table th,table td{padding:.9em 1.05em;vertical-align:top}
+thead{background:var(--ink);color:#fff}
+thead th:first-child{width:23%}
+thead th:nth-child(2){width:36%}
+tbody th{color:var(--accent)}
+tbody tr + tr{border-top:1px solid var(--line)}
+tbody tr:nth-child(2){background:#f1f7f4}
+.privasi{background:#fff4df;border-left:4px solid var(--gold);padding:1.05rem 1.35rem;border-radius:0 .45rem .45rem 0}
+ol{margin:.8em 0 1.4em;padding:0;counter-reset:tahap;list-style:none}
+li{position:relative;padding:.38em 0 .48em 2.5em;counter-increment:tahap}
+li:before{content:counter(tahap);position:absolute;top:.5em;left:0;width:1.92em;height:1.92em;display:grid;place-items:center;background:#d7eee3;color:#064e42;font-weight:700;font-size:.87em;border-radius:50%}
+#kesimpulan{border-color:#77ae9e;margin-bottom:0;padding:1.5rem 1.65rem .5rem;border-left:4px solid var(--accent);border-top:0;font-size:1.64rem;border-radius:0 .5rem 0 0;background:var(--soft)}
+#kesimpulan + p{background:var(--soft);padding:0 1.65rem 1.5rem;border-left:4px solid var(--accent);border-radius:0 0 .5rem 0}
+.faq h2{margin-bottom:.9em}
+.faq h3{font-size:1.13em;margin:0 0 .4em;padding-top:1.2em;border-top:1px solid var(--line)}
+.faq p{margin:0 0 1.3em}
+.penulis{margin:2.65rem 0 0;display:grid;grid-template-columns:3.3rem auto;column-gap:1.1rem;align-items:center;border-top:2px solid var(--ink);padding:1.4rem 0 0;font-size:.94rem;line-height:1.5}
+.penulis:before{content:"TR";font:bold 1.22rem Georgia,serif;letter-spacing:.04em;grid-row:span 2;color:#fff;background:var(--ink);display:grid;place-items:center;width:3.3rem;height:3.3rem;border-radius:50%}
+.penulis strong{font-size:1.05rem}.penulis p{margin:.48em 0 0}.penulis .editor{display:block;font-size:.95rem;color:#425e65;margin:.12em 0 0}.penulis .editor b{color:var(--accent)}.penulis .editor b:before{content:"·";padding-right:.38em;color:#62837a}
+@media(max-width:620px){
+  body{font-size:1.04rem;line-height:1.6}
+  article{width:calc(100% - 2.6rem)}
+  .folio{font-size:.8rem;gap:.28rem .8rem}.folio b{font-size:.74rem;letter-spacing:.08em}
+  .lead{font-size:1.05em}h1{font-size:clamp(2rem,8.7vw,2.6rem);margin-top:.6em}
+  h2,h3{text-wrap:pretty}h3{font-size:1.18em}
+  figure{margin:1.35rem 0 1.65rem}
+  .banding{font-size:.94em}
+  .banding table{min-width:0!important;display:block}
+  .banding thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  .banding tbody,.banding tr,.banding td,.banding th{display:block;width:100%}
+  .banding tbody th{padding:.6rem .95rem;background:var(--ink);color:#fff}
+  .banding tbody td{padding:.76rem .95rem}
+  .banding td + td{border-top:1px dashed var(--line)}
+  .banding td::before{display:block;color:var(--accent);font-weight:700;margin:0 0 .12rem}
+  .banding td:nth-child(2)::before{content:"Google Play"}
+  .banding td:nth-child(3)::before{content:"APK dari luar toko"}
+  .privasi{padding:.85rem 1rem}#kesimpulan,#kesimpulan+p{padding-inline:1.1rem}
+  .penulis{column-gap:.76rem}
+}
+@media print{body{font-size:11pt;background:white}article{width:100%;max-width:none;padding:0}h1{font-size:30pt}h2{font-size:18pt}h3{font-size:13pt}h1,h2,h3{break-after:avoid}figure,li,.banding,.penulis{break-inside:avoid}figure img{max-width:78%;margin:auto}a{color:inherit}*{print-color-adjust:exact}}
+</style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "id",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mengapa APK KAS77 tidak ditemukan di Google Play Store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hingga 28 Desember 2026, kami belum menemukan halaman resmi KAS77 di Google Play Indonesia. Penyebabnya belum diketahui. Menurut Bantuan Google Play, negara akun dan kompatibilitas perangkat juga memengaruhi aplikasi yang muncul."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah HP langsung terinfeksi setelah mengunduh APK?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tidak otomatis. Mengunduh dan memasang aplikasi adalah dua proses terpisah. Hapus file dari folder Unduhan tanpa membukanya."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Apakah memindai tautan sama dengan memindai file APK?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tidak. Pemindaian tautan hanya menilai alamat web tersebut. Isi file yang kamu terima bisa berubah meski alamat unduhannya tetap sama."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bagaimana cara mencari laporan tanpa mengunggah file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Masukkan nilai SHA-256 file ke kolom pencarian VirusTotal. Laporan akan muncul jika file tersebut pernah dianalisis dan hasilnya tersedia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bagaimana jika pengirim meminta Play Protect dimatikan?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Batalkan pemasangan dan biarkan perlindungan aktif. Jika pesan datang dari teman, hubungi dia lewat saluran lain untuk memastikan siapa yang mengirimnya."
+      }
     }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 28px 16px 56px;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 16.5px;
-      line-height: 1.75;
-    }
-    main {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 36px 32px;
-      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
-    }
-    @media (max-width: 600px) {
-      main { padding: 24px 18px; }
-    }
-    .meta {
-      font-size: 0.88rem;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-    h1 {
-      font-size: 1.85rem;
-      line-height: 1.3;
-      margin: 0 0 18px;
-      color: #0f172a;
-    }
-    h2 {
-      font-size: 1.32rem;
-      line-height: 1.35;
-      margin: 30px 0 12px;
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-      color: #0f172a;
-    }
-    h3 {
-      font-size: 1.08rem;
-      line-height: 1.4;
-      margin: 20px 0 8px;
-      color: #1e293b;
-    }
-    p { margin: 0 0 14px; }
-    ul, ol {
-      margin: 0 0 16px;
-      padding-left: 22px;
-    }
-    li { margin-bottom: 8px; }
-    a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
-    .table-wrap {
-      overflow-x: auto;
-      margin: 16px 0 20px;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.95rem;
-    }
-    th, td {
-      border: 1px solid var(--border);
-      padding: 10px 12px;
-      text-align: left;
-      vertical-align: top;
-    }
-    th {
-      background: #f1f5f9;
-      color: #0f172a;
-      font-weight: 600;
-    }
-    .note-box {
-      background: var(--accent-soft);
-      border-left: 4px solid var(--accent);
-      padding: 14px 16px;
-      border-radius: 6px;
-      margin: 18px 0;
-      font-size: 0.96rem;
-    }
-    footer {
-      margin-top: 28px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-  </style>
+  ]
+}
+  </script>
 </head>
 <body>
-  <main>
-    <article>
-      <div class="meta">Panduan Akses Mobile &amp; Keamanan Browser · Diperbarui Desember 2026</div>
-      <h1>Panduan Mengakses KAS77 lewat Browser HP Android dan iPhone</h1>
-
-      <p>Sebagian besar pengguna membuka <a href="https://kas77cs.com">KAS77</a> langsung dari ponsel karena lebih praktis dan tidak memerlukan instalasi aplikasi tambahan. Agar tampilan halaman terbaca nyaman serta sesi akun tetap aman di jaringan seluler, ada beberapa pengaturan dasar di browser Android maupun iOS yang berguna untuk diketahui.</p>
-
-      <p>Artikel ini merangkum perbedaan tampilan mobile dibanding desktop, langkah membuat pintasan ke layar utama HP, perbandingan browser yang umum dipakai, hingga cara menangani kendala jaringan seluler secara praktis.</p>
-
-      <h2>Perbedaan Tampilan Web Mobile dan Desktop</h2>
-      <p>Ketika dibuka melalui layar ponsel yang lebih sempit, halaman web secara otomatis menyesuaikan ukuran teks, kolom formulir, dan tata letak tombol agar tetap mudah disentuh dengan satu tangan. Menu navigasi yang biasanya melebar di komputer akan diringkas agar tidak menutupi area isi utama.</p>
-      <p>Karena tidak bergantung pada aplikasi terpisah, pembaruan tampilan atau perbaikan bug di sisi server juga langsung terlihat begitu halaman dimuat ulang di browser HP.</p>
-
-      <h2>Cara Membuat Pintasan Layar Utama (Tanpa Instal Aplikasi)</h2>
-      <p>Jika ingin membuka halaman resmi lebih cepat tanpa mengetik ulang alamat setiap kali berkunjung, gunakan fitur pintasan bawaan browser. Pintasan ini hanya menyimpan tautan resmi ke layar beranda ponsel dan hampir tidak memakan ruang penyimpanan.</p>
-
-      <h3>Di Google Chrome (Android)</h3>
-      <ol>
-        <li>Buka alamat resmi menggunakan aplikasi Google Chrome versi terbaru.</li>
-        <li>Pastikan halaman sudah termuat penuh dan alamat diawali <code>https://</code>.</li>
-        <li>Ketuk ikon titik tiga di pojok kanan atas browser.</li>
-        <li>Pilih menu <strong>Tambahkan ke layar utama</strong> (<em>Add to Home screen</em>), beri nama singkat, lalu ketuk <strong>Tambahkan</strong>.</li>
-      </ol>
-
-      <h3>Di Safari (iPhone / iOS)</h3>
-      <ol>
-        <li>Buka halaman resmi melalui browser Safari bawaan iPhone.</li>
-        <li>Ketuk ikon <strong>Bagikan</strong> (kotak dengan panah ke atas) di bagian bawah layar.</li>
-        <li>Gulir daftar menu lalu pilih <strong>Tambahkan ke Layar Utama</strong> (<em>Add to Home Screen</em>).</li>
-        <li>Periksa nama pintasan yang diinginkan, kemudian ketuk <strong>Tambah</strong> di pojok kanan atas.</li>
-      </ol>
-
-      <h2>Perbandingan Browser Mobile yang Disarankan</h2>
-      <p>Hampir semua browser modern sudah mendukung tampilan responsif. Berikut perbandingan singkat empat browser yang paling umum dipakai di Android dan iPhone:</p>
-
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Browser</th>
-              <th>Sistem Operasi</th>
-              <th>Pintasan Layar Utama</th>
-              <th>Catatan Penggunaan</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Google Chrome</td>
-              <td>Android &amp; iOS</td>
-              <td>Didukung penuh (Android)</td>
-              <td>Paling umum dipakai; sinkronisasi bookmark cepat dengan perangkat desktop.</td>
-            </tr>
-            <tr>
-              <td>Safari</td>
-              <td>iOS (iPhone/iPad)</td>
-              <td>Didukung penuh</td>
-              <td>Ringan dan hemat baterai di perangkat Apple dengan manajemen tab bawaan.</td>
-            </tr>
-            <tr>
-              <td>Mozilla Firefox</td>
-              <td>Android &amp; iOS</td>
-              <td>Didukung</td>
-              <td>Memiliki kontrol privasi pelacakan yang ketat; pastikan cookie situs tidak terblokir.</td>
-            </tr>
-            <tr>
-              <td>Microsoft Edge</td>
-              <td>Android &amp; iOS</td>
-              <td>Didukung</td>
-              <td>Cocok bagi pengguna yang terbiasa menyinkronkan bookmark dengan PC Windows.</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>Mengatasi Kendala Umum di Jaringan Seluler</h2>
-      <ul>
-        <li><strong>Halaman memuat lambat di 4G/5G:</strong> Tutup tab browser yang tidak terpakai dan hindari membuka halaman saat sinyal berpindah-pindah di area terbatas.</li>
-        <li><strong>Tampilan terasa terlalu besar atau terpotong:</strong> Periksa pengaturan browser dan pastikan opsi <em>Situs desktop</em> (Desktop site) tidak aktif secara tidak sengaja.</li>
-        <li><strong>Sesi keluar sendiri saat pindah aplikasi:</strong> Beberapa ponsel membatasi proses latar belakang demi menghemat baterai. Jika perlu berpindah aplikasi cukup lama, simpan pekerjaan terlebih dahulu lalu masuk kembali saat kembali ke browser.</li>
-        <li><strong>Tombol tidak merespons setelah pembaruan halaman:</strong> Hapus cache browser untuk situs tersebut atau coba muat ulang lewat tab penyamaran (incognito).</li>
-      </ul>
-
-      <h2>Pemeriksaan Keamanan Dasar di Browser HP</h2>
-      <div class="note-box">
-        Sebelum memasukkan nama pengguna atau kata sandi di layar ponsel, selalu periksa dua hal di bilah alamat: awalan <strong>https://</strong> (ikon gembok aktif) serta ejaan alamat domain yang tepat.
-      </div>
-      <ul>
-        <li>Gunakan pintasan atau bookmark yang dibuat sendiri alih-alih mengklik tautan dari pesan atau sumber tidak dikenal.</li>
-        <li>Hindari masuk ke akun menggunakan jaringan Wi-Fi publik tanpa proteksi bila sedang berada di tempat umum.</li>
-        <li>Aktifkan kunci layar (PIN, sidik jari, atau Face ID) pada ponsel pribadi agar akses browser tetap terlindungi.</li>
-        <li>Jika meminjam ponsel orang lain, gunakan mode penyamaran dan pastikan selalu keluar (logout) setelah selesai.</li>
-      </ul>
-
-      <h2>Pertanyaan Umum (FAQ)</h2>
-
-      <h3>Apakah perlu mengunduh file APK atau aplikasi khusus untuk membuka KAS77 di HP?</h3>
-      <p>Tidak perlu. Seluruh halaman dirancang responsif agar bisa dibuka langsung lewat browser bawaan seperti Google Chrome di Android maupun Safari di iPhone.</p>
-
-      <h3>Apakah pintasan layar utama (Add to Home Screen) aman dan memakan memori HP?</h3>
-      <p>Aman dan sangat ringan karena pintasan tersebut hanya berupa tautan cepat menuju browser, bukan instalasi aplikasi penuh sehingga hampir tidak memakai ruang penyimpanan.</p>
-
-      <h3>Kenapa tampilan halaman di HP kadang terasa lambat saat memakai data seluler?</h3>
-      <p>Penyebab tersering adalah sinyal seluler yang tidak stabil, terlalu banyak tab browser terbuka bersamaan, atau cache lama yang menumpuk. Memuat ulang halaman setelah membersihkan cache biasanya membantu.</p>
-
-      <p>Dengan memakai browser mobile yang terbarui, menyimpan pintasan resmi di layar utama, serta rutin memeriksa ikon keamanan HTTPS, akses melalui ponsel Android maupun iPhone dapat berlangsung lancar tanpa perlu memasang aplikasi tambahan.</p>
-
-      <footer>
-        Catatan informasi akses web mobile · 2026
-      </footer>
-    </article>
-  </main>
+<main>
+<article>
+<div class="folio"><b>Keamanan Android</b><time datetime="2026-12-28">Diperbarui 28 Desember 2026</time></div>
+<h1 id="cara-cek-keamanan-apk-kas77-sebelum-memasangnya-di-android">Cara Cek Keamanan APK KAS77 Sebelum Memasangnya di Android</h1>
+<p>Jika kamu menerima file ini lewat pesan, <strong>tunda pemasangan</strong> sampai asalnya jelas.</p>
+<p>Temanmu mengirim <code>KAS77.apk</code> beserta tangkapan layar hasil pemindaian tanpa temuan. Apakah file yang dipindai sama dengan yang kamu terima?</p>
+<p>Nama dan ikon bisa sama meski isi file berbeda. Kalau file sudah tersimpan, <a href="#pindai-apk">pindai tanpa instalasi</a>. Jika baru menerima tautan, periksa sumbernya dulu tanpa mengunduh apa pun.</p>
+<figure>
+  <img src="assets/img/cek-keamanan-file-apk-android.webp" width="1774" height="887" fetchpriority="high" decoding="async" alt="Ilustrasi kaca pembesar di atas file APK dengan ponsel di belakangnya" style="display:block;max-width:100%;height:auto">
+</figure>
+<h2 id="cara-mengecek-sumber-apk-kas77">Cara Mengecek Sumber APK KAS77</h2>
+<p>Cari nama aplikasinya langsung di Google Play Store. Jika ada hasil serupa, cek profil pengembang dan aplikasi lain yang diterbitkannya. Bandingkan kontak dukungan dengan yang tercantum di situs penerbit yang kamu temukan secara mandiri.</p>
+<h3 id="apa-bedanya-dengan-mengunduh-dari-google-play">Apa bedanya dengan mengunduh dari Google Play?</h3>
+<p>APK adalah paket instalasi aplikasi Android. Memasangnya langsung dari browser atau pengelola file dikenal sebagai <em>sideloading</em>.</p>
+<div class="banding" role="region" aria-label="Perbandingan sumber aplikasi" tabindex="0" style="max-width:100%;overflow-x:auto">
+<table style="width:100%;min-width:32rem;border-collapse:collapse;text-align:left">
+  <thead>
+    <tr><th scope="col">Yang dicek</th><th scope="col">Google Play</th><th scope="col">APK dari luar toko</th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Penerbit</th><td>Profil pengembang di toko</td><td>Perlu konfirmasi dari sumber tepercaya</td></tr>
+    <tr><th scope="row">Keamanan</th><td>Play Protect memeriksa aplikasi sebelum diunduh</td><td>Play Protect juga dapat memeriksa aplikasi saat dipasang</td></tr>
+    <tr><th scope="row">Pembaruan</th><td>Bisa otomatis lewat toko</td><td>Bergantung pada pengembang dan jalur distribusi</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Sejak September 2026, Google menerapkan <a href="https://support.google.com/android/answer/17065026?hl=id">verifikasi pengembang Android</a> di Indonesia melalui toko yang berpartisipasi. Ketentuan ini berlaku pada perangkat bersertifikasi yang menjalankan Android 8 atau lebih baru.</p>
+<p>Jika Android menampilkan peringatan bahwa pengembang belum terverifikasi, batalkan pemasangan.</p>
+<h2 id="pindai-apk">Cara Cek APK KAS77 di VirusTotal Tanpa Instalasi</h2>
+<p>VirusTotal menghimpun hasil dari <a href="https://docs.virustotal.com/reference/overview">lebih dari 70 produk antivirus</a>. Jumlah pemindai yang mendukung tiap jenis file bisa berbeda.</p>
+<p class="privasi"><strong>Jangan unggah file rahasia.</strong> <a href="https://docs.virustotal.com/docs/how-it-works">Layanan standar VirusTotal</a> dapat membagikan sampel kepada mitra keamanan dan pelanggan premium. Hindari mengunggah aplikasi internal kantor atau berkas pribadi.</p>
+<h3 id="langkah-pemindaian-di-hp">Langkah pemindaian di HP</h3>
+<ol type="1">
+<li>Buka <a href="https://www.virustotal.com/gui/home/upload">halaman unggah VirusTotal</a> dan pilih tab <strong>File</strong>.</li>
+<li>Ketuk <strong>Choose file</strong> atau <strong>Pilih file</strong>, lalu buka folder <strong>Unduhan</strong>.</li>
+<li>Pilih berkas berekstensi <code>.apk</code> yang ingin diperiksa. Perhatikan nama dan ukurannya, terutama jika ada beberapa salinan.</li>
+<li>Konfirmasi unggahan jika diminta. Jika laporan lama langsung muncul, cek tanggal analisis terakhir.</li>
+<li>Buka tab <strong>Detection</strong> dan lihat hasil masing-masing mesin pemindai.</li>
+</ol>
+<h3 id="apa-arti-angka-070-pada-laporan">Apa arti angka 0/70 pada laporan?</h3>
+<p>Sebagai ilustrasi, <strong>0/70</strong> berarti tak satu pun dari 70 pemindai menandai file sebagai berbahaya saat itu. Status <em>Undetected</em> tetap tidak menjamin keamanan file. Kami belum menguji sampel APK KAS77.</p>
+<p>Satu pemindai bisa saja keliru. Tetap tunda pemasangan bila ada peringatan. Jika beberapa mesin mendeteksi ancaman serupa, hapus file dan jangan teruskan ke orang lain.</p>
+<h3 id="bagaimana-cara-mencocokkan-file-dengan-laporan-teman">Bagaimana cara mencocokkan file dengan laporan teman?</h3>
+<p>Di laporan VirusTotal untuk file yang kamu pilih, buka tab <strong>Details</strong>. Cari <strong>SHA-256</strong>, sidik jari digital file. Bandingkan seluruh nilainya dengan laporan temanmu.</p>
+<p><strong>Kalau nilainya berbeda, laporan itu merujuk ke file lain.</strong> Jika tangkapan layar hanya berisi angka deteksi, minta nilai SHA-256 dan cari langsung di VirusTotal.</p>
+<h2 id="izin-android">Izin Akses Apa Saja yang Perlu Diwaspadai?</h2>
+<p>Waspadai akses yang tidak berkaitan dengan fitur yang kamu pakai. Contoh berikut berlaku umum di Android. Izin APK KAS77 belum terverifikasi.</p>
+<h3 id="baca-sms-dan-kode-otp">Baca SMS dan kode OTP</h3>
+<p>Izin <strong>Baca SMS</strong> bisa memberi aplikasi akses ke kode sekali pakai (OTP) dari bank. Tolak permintaan itu jika alasannya sekadar mengisi kode otomatis. Android mendukung <a href="https://developers.google.com/android/play-protect/warning-dev-guidance?hl=id">verifikasi nomor tanpa membaca seluruh kotak masuk</a>.</p>
+<h3 id="layanan-aksesibilitas-dan-tampilan-di-atas-aplikasi-lain">Layanan aksesibilitas dan tampilan di atas aplikasi lain</h3>
+<p><a href="https://support.google.com/android/answer/12623953?hl=id">Layanan aksesibilitas</a> atau <strong>Accessibility Service</strong> dapat membaca isi layar dan menjalankan tindakan atas namamu. Waspadai aplikasi yang mendesakmu mengaktifkan layanan aksesibilitas hanya untuk melanjutkan pendaftaran.</p>
+<p>Ada pula izin terpisah bernama <strong>Tampil di atas aplikasi lain</strong> (<em>overlay</em>). Aplikasi berbahaya bisa menyalahgunakannya untuk menutupi layar asli dengan formulir palsu. Jika tiba-tiba muncul permintaan PIN yang tak biasa, tutup tanpa mengisinya.</p>
+<h3 id="instal-aplikasi-tidak-dikenal">Instal aplikasi tidak dikenal</h3>
+<p>Opsi <strong>Install unknown apps</strong> memungkinkan browser atau pengelola file memulai pemasangan APK. Cari <strong>Instal aplikasi tidak dikenal</strong> di Setelan, pilih aplikasi sumber, lalu matikan <strong>Izinkan dari sumber ini</strong>. Nama menu bisa berbeda antarponsel.</p>
+<figure>
+  <img src="assets/img/perlindungan-izin-aplikasi-android.webp" width="1774" height="887" loading="lazy" decoding="async" alt="Ilustrasi perisai bergembok di layar ponsel dengan ikon pesan dan pengaturan" style="display:block;max-width:100%;height:auto">
+</figure>
+<h2 id="play-protect">Apa yang Harus Dilakukan Jika APK Sudah Terpasang?</h2>
+<p>Jika telanjur membagikan PIN atau OTP perbankan, segera hubungi nomor resmi bank di kartu lewat HP lain.</p>
+<ol type="1">
+<li>Buka <strong>Setelan → Aplikasi</strong>, pilih aplikasi yang mencurigakan, lalu ketuk <strong>Izin</strong>. Ikuti <a href="https://support.google.com/android/answer/9431959?hl=id">panduan mengubah izin aplikasi Android</a> untuk mencabut akses sensitif. Cek juga menu <strong>Aksesibilitas</strong> secara terpisah.</li>
+<li>Pilih <strong>Uninstal</strong> di halaman info aplikasi. Menghapus file APK saja tidak menghapus aplikasi yang terpasang.</li>
+<li>Buka <strong>Play Store → ikon profil → Play Protect → Setelan</strong>. Aktifkan <strong>Pindai aplikasi dengan Play Protect</strong> sesuai <a href="https://support.google.com/googleplay/answer/2812853?hl=id">panduan Google Play Protect</a>, lalu kembali ke halaman Play Protect dan jalankan pemindaian.</li>
+</ol>
+<p>Jika sempat memasukkan kata sandi ke formulir mencurigakan, ganti kata sandi itu lewat perangkat lain yang tepercaya.</p>
+<section class="faq" aria-labelledby="faq-seputar-apk-kas77">
+<h2 id="faq-seputar-apk-kas77">FAQ Seputar APK KAS77</h2>
+<h3 id="mengapa-apk-kas77-tidak-ditemukan-di-google-play-store">Mengapa APK KAS77 tidak ditemukan di Google Play Store?</h3>
+<p>Hingga 28 Desember 2026, kami belum menemukan halaman resmi KAS77 di Google Play Indonesia. Penyebabnya belum diketahui. Menurut <a href="https://support.google.com/googleplay/answer/15163227?hl=id">Bantuan Google Play</a>, negara akun dan kompatibilitas perangkat juga memengaruhi aplikasi yang muncul.</p>
+<h3 id="apakah-hp-langsung-terinfeksi-setelah-mengunduh-apk">Apakah HP langsung terinfeksi setelah mengunduh APK?</h3>
+<p>Tidak otomatis. Mengunduh dan memasang aplikasi adalah dua proses terpisah. Hapus file dari folder Unduhan tanpa membukanya.</p>
+<h3 id="apakah-memindai-tautan-sama-dengan-memindai-file-apk">Apakah memindai tautan sama dengan memindai file APK?</h3>
+<p>Tidak. Pemindaian tautan hanya menilai alamat web tersebut. Isi file yang kamu terima bisa berubah meski alamat unduhannya tetap sama.</p>
+<h3 id="bagaimana-cara-mencari-laporan-tanpa-mengunggah-file">Bagaimana cara mencari laporan tanpa mengunggah file?</h3>
+<p>Masukkan nilai SHA-256 file ke kolom pencarian VirusTotal. Laporan akan muncul jika file tersebut pernah dianalisis dan hasilnya tersedia.</p>
+<h3 id="bagaimana-jika-pengirim-meminta-play-protect-dimatikan">Bagaimana jika pengirim meminta Play Protect dimatikan?</h3>
+<p>Batalkan pemasangan dan biarkan perlindungan aktif. Jika pesan datang dari teman, hubungi dia lewat saluran lain untuk memastikan siapa yang mengirimnya.</p>
+</section>
+<h2 id="kesimpulan">Kesimpulan</h2>
+<p><strong>Jangan pasang APK KAS77 jika sumbernya belum jelas.</strong> Hasil pemindaian membantu mengenali ancaman, tetapi tidak membuktikan siapa penerbitnya. Jika aplikasi sudah terpasang, <a href="#izin-android">tinjau izin sensitif</a> dan <a href="#play-protect">jalankan pemindaian Play Protect</a>.</p>
+<aside class="penulis" aria-label="Tentang penulis">
+  <div class="kredit">
+    <strong>Ditulis oleh Tim Redaksi</strong>
+    <span class="editor">Editor penanggung jawab <b>Jay Alexander</b></span>
+  </div>
+  <p>Tim Redaksi menyusun panduan keamanan Android dan perlindungan data pribadi berdasarkan dokumentasi resmi Google dan VirusTotal. Lihat <a href="/pedoman-editorial">pedoman verifikasi kami</a>.</p>
+</aside>
+</article>
+</main>
 </body>
 </html>
