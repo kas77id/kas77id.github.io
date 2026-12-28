@@ -3,120 +3,262 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jay Alexander — Panduan Pengalaman Web Ringan &amp; Nyaman</title>
-  <meta name="description" content="Profil dan catatan praktis Jay Alexander seputar tampilan web yang ringan, cepat dibuka di HP maupun laptop, dan nyaman digunakan sehari-hari.">
+  <title>Akses KAS77 di HP Android &amp; iOS: Panduan Browser Aman</title>
+  <meta name="description" content="Simak cara mengakses KAS77 lewat browser HP Android dan iPhone tanpa aplikasi tambahan, cara simpan pintasan layar utama, dan tips cek keamanan HTTPS.">
+  <link rel="canonical" href="https://kas77id.github.io/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Akses KAS77 di HP Android &amp; iOS: Panduan Browser Aman">
+  <meta property="og:description" content="Simak cara mengakses KAS77 lewat browser HP Android dan iPhone tanpa aplikasi tambahan, cara simpan pintasan layar utama, dan tips cek keamanan HTTPS.">
+  <meta property="og:url" content="https://kas77id.github.io/">
+  <meta property="og:locale" content="id_ID">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Apakah perlu mengunduh file APK atau aplikasi khusus untuk membuka KAS77 di HP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tidak perlu. Seluruh halaman dirancang responsif agar bisa dibuka langsung lewat browser bawaan seperti Google Chrome di Android maupun Safari di iPhone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Apakah pintasan layar utama (Add to Home Screen) aman dan memakan memori HP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Aman dan sangat ringan karena pintasan tersebut hanya berupa tautan cepat menuju browser, bukan instalasi aplikasi penuh sehingga hampir tidak memakai ruang penyimpanan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Kenapa tampilan halaman di HP kadang terasa lambat saat memakai data seluler?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Penyebab tersering adalah sinyal seluler yang tidak stabil, terlalu banyak tab browser terbuka bersamaan, atau cache lama yang menumpuk. Memuat ulang halaman setelah membersihkan cache biasanya membantu."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f8fafc;
       --card: #ffffff;
-      --text: #0f172a;
+      --text: #1e293b;
       --muted: #475569;
-      --accent: #1d4ed8;
       --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 28px 16px 56px;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.75;
     }
-    .wrap {
-      max-width: 760px;
+    main {
+      max-width: 780px;
       margin: 0 auto;
-      padding: 40px 20px 64px;
-    }
-    .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 32px;
-      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      border-radius: 12px;
+      padding: 36px 32px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
-    .header {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      margin-bottom: 24px;
-      flex-wrap: wrap;
+    @media (max-width: 600px) {
+      main { padding: 24px 18px; }
     }
-    .avatar {
-      width: 88px;
-      height: 88px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid var(--border);
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 10px;
     }
     h1 {
-      margin: 0 0 4px;
-      font-size: 1.65rem;
-      line-height: 1.25;
-    }
-    .subtitle {
-      margin: 0;
-      color: var(--muted);
-      font-size: 0.98rem;
+      font-size: 1.85rem;
+      line-height: 1.3;
+      margin: 0 0 18px;
+      color: #0f172a;
     }
     h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
+      font-size: 1.32rem;
+      line-height: 1.35;
+      margin: 30px 0 12px;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      color: #0f172a;
     }
-    p {
-      margin: 0 0 14px;
+    h3 {
+      font-size: 1.08rem;
+      line-height: 1.4;
+      margin: 20px 0 8px;
       color: #1e293b;
     }
-    ul {
-      padding-left: 20px;
+    p { margin: 0 0 14px; }
+    ul, ol {
       margin: 0 0 16px;
+      padding-left: 22px;
     }
-    li {
-      margin-bottom: 8px;
-      color: #1e293b;
-    }
+    li { margin-bottom: 8px; }
     a {
       color: var(--accent);
       font-weight: 600;
       text-decoration: underline;
+      text-underline-offset: 2px;
     }
-    .footer {
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 600;
+    }
+    .note-box {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 18px 0;
+      font-size: 0.96rem;
+    }
+    footer {
       margin-top: 28px;
-      padding-top: 18px;
+      padding-top: 16px;
       border-top: 1px solid var(--border);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <article class="card">
-      <div class="header">
-        <img class="avatar" src="avatar.jpg" alt="Jay Alexander">
-        <div>
-          <h1>Jay Alexander</h1>
-          <p class="subtitle">Pengelola Platform Hiburan Digital &bull; Jakarta, Indonesia</p>
-        </div>
+  <main>
+    <article>
+      <div class="meta">Panduan Akses Mobile &amp; Keamanan Browser · Diperbarui Desember 2026</div>
+      <h1>Panduan Mengakses KAS77 lewat Browser HP Android dan iPhone</h1>
+
+      <p>Sebagian besar pengguna membuka <a href="https://kas77cs.com">KAS77</a> langsung dari ponsel karena lebih praktis dan tidak memerlukan instalasi aplikasi tambahan. Agar tampilan halaman terbaca nyaman serta sesi akun tetap aman di jaringan seluler, ada beberapa pengaturan dasar di browser Android maupun iOS yang berguna untuk diketahui.</p>
+
+      <p>Artikel ini merangkum perbedaan tampilan mobile dibanding desktop, langkah membuat pintasan ke layar utama HP, perbandingan browser yang umum dipakai, hingga cara menangani kendala jaringan seluler secara praktis.</p>
+
+      <h2>Perbedaan Tampilan Web Mobile dan Desktop</h2>
+      <p>Ketika dibuka melalui layar ponsel yang lebih sempit, halaman web secara otomatis menyesuaikan ukuran teks, kolom formulir, dan tata letak tombol agar tetap mudah disentuh dengan satu tangan. Menu navigasi yang biasanya melebar di komputer akan diringkas agar tidak menutupi area isi utama.</p>
+      <p>Karena tidak bergantung pada aplikasi terpisah, pembaruan tampilan atau perbaikan bug di sisi server juga langsung terlihat begitu halaman dimuat ulang di browser HP.</p>
+
+      <h2>Cara Membuat Pintasan Layar Utama (Tanpa Instal Aplikasi)</h2>
+      <p>Jika ingin membuka halaman resmi lebih cepat tanpa mengetik ulang alamat setiap kali berkunjung, gunakan fitur pintasan bawaan browser. Pintasan ini hanya menyimpan tautan resmi ke layar beranda ponsel dan hampir tidak memakan ruang penyimpanan.</p>
+
+      <h3>Di Google Chrome (Android)</h3>
+      <ol>
+        <li>Buka alamat resmi menggunakan aplikasi Google Chrome versi terbaru.</li>
+        <li>Pastikan halaman sudah termuat penuh dan alamat diawali <code>https://</code>.</li>
+        <li>Ketuk ikon titik tiga di pojok kanan atas browser.</li>
+        <li>Pilih menu <strong>Tambahkan ke layar utama</strong> (<em>Add to Home screen</em>), beri nama singkat, lalu ketuk <strong>Tambahkan</strong>.</li>
+      </ol>
+
+      <h3>Di Safari (iPhone / iOS)</h3>
+      <ol>
+        <li>Buka halaman resmi melalui browser Safari bawaan iPhone.</li>
+        <li>Ketuk ikon <strong>Bagikan</strong> (kotak dengan panah ke atas) di bagian bawah layar.</li>
+        <li>Gulir daftar menu lalu pilih <strong>Tambahkan ke Layar Utama</strong> (<em>Add to Home Screen</em>).</li>
+        <li>Periksa nama pintasan yang diinginkan, kemudian ketuk <strong>Tambah</strong> di pojok kanan atas.</li>
+      </ol>
+
+      <h2>Perbandingan Browser Mobile yang Disarankan</h2>
+      <p>Hampir semua browser modern sudah mendukung tampilan responsif. Berikut perbandingan singkat empat browser yang paling umum dipakai di Android dan iPhone:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Browser</th>
+              <th>Sistem Operasi</th>
+              <th>Pintasan Layar Utama</th>
+              <th>Catatan Penggunaan</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Google Chrome</td>
+              <td>Android &amp; iOS</td>
+              <td>Didukung penuh (Android)</td>
+              <td>Paling umum dipakai; sinkronisasi bookmark cepat dengan perangkat desktop.</td>
+            </tr>
+            <tr>
+              <td>Safari</td>
+              <td>iOS (iPhone/iPad)</td>
+              <td>Didukung penuh</td>
+              <td>Ringan dan hemat baterai di perangkat Apple dengan manajemen tab bawaan.</td>
+            </tr>
+            <tr>
+              <td>Mozilla Firefox</td>
+              <td>Android &amp; iOS</td>
+              <td>Didukung</td>
+              <td>Memiliki kontrol privasi pelacakan yang ketat; pastikan cookie situs tidak terblokir.</td>
+            </tr>
+            <tr>
+              <td>Microsoft Edge</td>
+              <td>Android &amp; iOS</td>
+              <td>Didukung</td>
+              <td>Cocok bagi pengguna yang terbiasa menyinkronkan bookmark dengan PC Windows.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
-      <p>Halo, saya Jay Alexander. Sehari-hari saya fokus merancang dan menjaga pengalaman pengguna di web agar tetap ringan, cepat terbuka, dan nyaman diakses dari layar HP kecil maupun laptop standar.</p>
-
-      <p>Prinsip yang sama juga saya terapkan bersama tim <a href="https://kas77cs.com">KAS77</a> agar pengunjung tidak perlu menunggu lama saat membuka halaman dan selalu mudah menemukan informasi yang dicari.</p>
-
-      <h2>Tiga Hal Sederhana yang Membuat Website Terasa Nyaman</h2>
+      <h2>Mengatasi Kendala Umum di Jaringan Seluler</h2>
       <ul>
-        <li><strong>Tata letak bersih dan lega:</strong> Spasi yang pas membuat mata tidak cepat lelah saat membaca di layar ponsel.</li>
-        <li><strong>Navigasi yang jelas:</strong> Menu utama cukup berisi hal penting sehingga pengunjung langsung tahu harus klik ke mana.</li>
-        <li><strong>Ukuran halaman tetap ringan:</strong> Gambar yang ringkas dan struktur rapi membantu halaman tetap lancar meski koneksi internet sedang tidak stabil.</li>
+        <li><strong>Halaman memuat lambat di 4G/5G:</strong> Tutup tab browser yang tidak terpakai dan hindari membuka halaman saat sinyal berpindah-pindah di area terbatas.</li>
+        <li><strong>Tampilan terasa terlalu besar atau terpotong:</strong> Periksa pengaturan browser dan pastikan opsi <em>Situs desktop</em> (Desktop site) tidak aktif secara tidak sengaja.</li>
+        <li><strong>Sesi keluar sendiri saat pindah aplikasi:</strong> Beberapa ponsel membatasi proses latar belakang demi menghemat baterai. Jika perlu berpindah aplikasi cukup lama, simpan pekerjaan terlebih dahulu lalu masuk kembali saat kembali ke browser.</li>
+        <li><strong>Tombol tidak merespons setelah pembaruan halaman:</strong> Hapus cache browser untuk situs tersebut atau coba muat ulang lewat tab penyamaran (incognito).</li>
       </ul>
 
-      <h2>Catatan Singkat</h2>
-      <p>Halaman ini saya gunakan sebagai profil ringkas dan dokumentasi publik seputar desain antarmuka web yang ramah pengguna. Semua pembahasan di sini berfokus pada kenyamanan akses, kecepatan halaman, dan kemudahan navigasi untuk penggunaan sehari-hari.</p>
-
-      <div class="footer">
-        &copy; 2026 Jay Alexander &bull; Jakarta, Indonesia
+      <h2>Pemeriksaan Keamanan Dasar di Browser HP</h2>
+      <div class="note-box">
+        Sebelum memasukkan nama pengguna atau kata sandi di layar ponsel, selalu periksa dua hal di bilah alamat: awalan <strong>https://</strong> (ikon gembok aktif) serta ejaan alamat domain yang tepat.
       </div>
+      <ul>
+        <li>Gunakan pintasan atau bookmark yang dibuat sendiri alih-alih mengklik tautan dari pesan atau sumber tidak dikenal.</li>
+        <li>Hindari masuk ke akun menggunakan jaringan Wi-Fi publik tanpa proteksi bila sedang berada di tempat umum.</li>
+        <li>Aktifkan kunci layar (PIN, sidik jari, atau Face ID) pada ponsel pribadi agar akses browser tetap terlindungi.</li>
+        <li>Jika meminjam ponsel orang lain, gunakan mode penyamaran dan pastikan selalu keluar (logout) setelah selesai.</li>
+      </ul>
+
+      <h2>Pertanyaan Umum (FAQ)</h2>
+
+      <h3>Apakah perlu mengunduh file APK atau aplikasi khusus untuk membuka KAS77 di HP?</h3>
+      <p>Tidak perlu. Seluruh halaman dirancang responsif agar bisa dibuka langsung lewat browser bawaan seperti Google Chrome di Android maupun Safari di iPhone.</p>
+
+      <h3>Apakah pintasan layar utama (Add to Home Screen) aman dan memakan memori HP?</h3>
+      <p>Aman dan sangat ringan karena pintasan tersebut hanya berupa tautan cepat menuju browser, bukan instalasi aplikasi penuh sehingga hampir tidak memakai ruang penyimpanan.</p>
+
+      <h3>Kenapa tampilan halaman di HP kadang terasa lambat saat memakai data seluler?</h3>
+      <p>Penyebab tersering adalah sinyal seluler yang tidak stabil, terlalu banyak tab browser terbuka bersamaan, atau cache lama yang menumpuk. Memuat ulang halaman setelah membersihkan cache biasanya membantu.</p>
+
+      <p>Dengan memakai browser mobile yang terbarui, menyimpan pintasan resmi di layar utama, serta rutin memeriksa ikon keamanan HTTPS, akses melalui ponsel Android maupun iPhone dapat berlangsung lancar tanpa perlu memasang aplikasi tambahan.</p>
+
+      <footer>
+        Catatan informasi akses web mobile · 2026
+      </footer>
     </article>
   </main>
 </body>
